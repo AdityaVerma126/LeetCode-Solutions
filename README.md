@@ -23,4 +23,16 @@ My LeetCode solutions in C++
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0020-valid-parentheses) |
+## Tree
+|  |
+| ------- |
+| [0110-balanced-binary-tree](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0110-balanced-binary-tree) |
+## Depth-First Search
+|  |
+| ------- |
+| [0110-balanced-binary-tree](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0110-balanced-binary-tree) |
+## Binary Tree
+|  |
+| ------- |
+| [0110-balanced-binary-tree](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0110-balanced-binary-tree) |
 <!---LeetCode Topics End-->
