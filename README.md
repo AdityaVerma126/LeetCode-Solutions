@@ -42,4 +42,8 @@ My LeetCode solutions in C++
 |  |
 | ------- |
 | [0543-diameter-of-binary-tree](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0543-diameter-of-binary-tree) |
+## Database
+|  |
+| ------- |
+| [1581-customer-who-visited-but-did-not-make-any-transactions](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/1581-customer-who-visited-but-did-not-make-any-transactions) |
 <!---LeetCode Topics End-->
