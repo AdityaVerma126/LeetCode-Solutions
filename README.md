@@ -26,18 +26,21 @@ My LeetCode solutions in C++
 ## Tree
 |  |
 | ------- |
+| [0101-symmetric-tree](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0101-symmetric-tree) |
 | [0110-balanced-binary-tree](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0110-balanced-binary-tree) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0543-diameter-of-binary-tree](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0543-diameter-of-binary-tree) |
 ## Depth-First Search
 |  |
 | ------- |
+| [0101-symmetric-tree](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0101-symmetric-tree) |
 | [0110-balanced-binary-tree](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0110-balanced-binary-tree) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0543-diameter-of-binary-tree](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0543-diameter-of-binary-tree) |
 ## Binary Tree
 |  |
 | ------- |
+| [0101-symmetric-tree](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0101-symmetric-tree) |
 | [0110-balanced-binary-tree](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0110-balanced-binary-tree) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0543-diameter-of-binary-tree](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0543-diameter-of-binary-tree) |
@@ -54,4 +57,8 @@ My LeetCode solutions in C++
 |  |
 | ------- |
 | [0124-binary-tree-maximum-path-sum](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0124-binary-tree-maximum-path-sum) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0101-symmetric-tree](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0101-symmetric-tree) |
 <!---LeetCode Topics End-->
