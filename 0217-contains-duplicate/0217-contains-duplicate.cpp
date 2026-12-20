@@ -3,7 +3,7 @@ public:
     bool containsDuplicate(vector<int>& nums) {
         unordered_set<int> s;
         for(auto i :nums){
-            if(s.count(i)){
+            if(s.count(i)){   //s.count(i) checks whether the element already exists
                 return true;
             }
             s.insert(i);
