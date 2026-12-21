@@ -9,6 +9,7 @@ My LeetCode solutions in C++
 | [0027-remove-element](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0027-remove-element) |
 | [0066-plus-one](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0066-plus-one) |
 | [0217-contains-duplicate](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0217-contains-duplicate) |
+| [0219-contains-duplicate-ii](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0219-contains-duplicate-ii) |
 ## Two Pointers
 |  |
 | ------- |
@@ -85,6 +86,7 @@ My LeetCode solutions in C++
 |  |
 | ------- |
 | [0217-contains-duplicate](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0217-contains-duplicate) |
+| [0219-contains-duplicate-ii](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0219-contains-duplicate-ii) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 ## Sorting
 |  |
@@ -103,4 +105,8 @@ My LeetCode solutions in C++
 |  |
 | ------- |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
+## Sliding Window
+|  |
+| ------- |
+| [0219-contains-duplicate-ii](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0219-contains-duplicate-ii) |
 <!---LeetCode Topics End-->
