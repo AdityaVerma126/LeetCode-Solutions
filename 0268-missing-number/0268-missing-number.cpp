@@ -13,8 +13,8 @@ public:
         // }
         // return nums.size();
            int  n = nums.size();
-            int sumA = accumulate(nums.begin(),nums.end(),0);
-            int sumN= (n*(n+1))/2;
+            int sumA = accumulate(nums.begin(),nums.end(),0); // sum  of number in the array
+            int sumN= (n*(n+1))/2;    // sum of first n natural numbers 
             return sumN - sumA;
                 }
 };
