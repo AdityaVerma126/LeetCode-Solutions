@@ -10,6 +10,7 @@ My LeetCode solutions in C++
 | [0066-plus-one](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0066-plus-one) |
 | [0217-contains-duplicate](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0219-contains-duplicate-ii) |
+| [0888-fair-candy-swap](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0888-fair-candy-swap) |
 ## Two Pointers
 |  |
 | ------- |
@@ -87,11 +88,13 @@ My LeetCode solutions in C++
 | ------- |
 | [0217-contains-duplicate](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0219-contains-duplicate-ii) |
+| [0888-fair-candy-swap](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0888-fair-candy-swap) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 ## Sorting
 |  |
 | ------- |
 | [0217-contains-duplicate](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0217-contains-duplicate) |
+| [0888-fair-candy-swap](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0888-fair-candy-swap) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 ## Math
 |  |
@@ -109,4 +112,8 @@ My LeetCode solutions in C++
 |  |
 | ------- |
 | [0219-contains-duplicate-ii](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0219-contains-duplicate-ii) |
+## Binary Search
+|  |
+| ------- |
+| [0888-fair-candy-swap](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0888-fair-candy-swap) |
 <!---LeetCode Topics End-->
