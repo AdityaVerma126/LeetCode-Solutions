@@ -23,8 +23,8 @@ public:
        TreeNode* buildTree1(vector<int>& preorder , int preStart,int preEnd,vector<int>&inorder, int inStart,int inEnd,unordered_map<int,int>& mpp){
         if(preStart >preEnd ||inStart>inEnd)return NULL;
         TreeNode* root = new TreeNode(preorder[preStart]);
-        long long inRoot = mpp[root->val];
-        long long numsLeft = inRoot -inStart;
+        int inRoot = mpp[root->val];
+        int numsLeft = inRoot -inStart;
 
         root->left = buildTree1(preorder , preStart+1,preStart+numsLeft,inorder,inStart,inRoot-1,mpp);
         root->right = buildTree1(preorder , preStart+numsLeft +1,preEnd,inorder,inRoot+1,inEnd,mpp);
