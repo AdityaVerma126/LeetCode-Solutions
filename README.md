@@ -17,6 +17,7 @@ My LeetCode solutions in C++
 | [0414-third-maximum-number](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0414-third-maximum-number) |
 | [0697-degree-of-an-array](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0697-degree-of-an-array) |
 | [0888-fair-candy-swap](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0888-fair-candy-swap) |
+| [3842-toggle-light-bulbs](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/3842-toggle-light-bulbs) |
 ## Two Pointers
 |  |
 | ------- |
@@ -117,6 +118,7 @@ My LeetCode solutions in C++
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 | [0888-fair-candy-swap](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0888-fair-candy-swap) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
+| [3842-toggle-light-bulbs](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/3842-toggle-light-bulbs) |
 ## Sorting
 |  |
 | ------- |
@@ -126,6 +128,7 @@ My LeetCode solutions in C++
 | [0414-third-maximum-number](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0414-third-maximum-number) |
 | [0888-fair-candy-swap](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0888-fair-candy-swap) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
+| [3842-toggle-light-bulbs](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/3842-toggle-light-bulbs) |
 ## Math
 |  |
 | ------- |
@@ -164,4 +167,8 @@ My LeetCode solutions in C++
 | ------- |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
+## Simulation
+|  |
+| ------- |
+| [3842-toggle-light-bulbs](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/3842-toggle-light-bulbs) |
 <!---LeetCode Topics End-->
