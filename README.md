@@ -28,6 +28,7 @@ My LeetCode solutions in C++
 | ------- |
 | [0020-valid-parentheses](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0020-valid-parentheses) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0297-serialize-and-deserialize-binary-tree) |
+| [3894-traffic-signal-color](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/3894-traffic-signal-color) |
 ## Stack
 |  |
 | ------- |
@@ -139,6 +140,7 @@ My LeetCode solutions in C++
 | ------- |
 | [0066-plus-one](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0066-plus-one) |
 | [0268-missing-number](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0268-missing-number) |
+| [3894-traffic-signal-color](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/3894-traffic-signal-color) |
 ## Binary Lifting
 |  |
 | ------- |
@@ -176,6 +178,7 @@ My LeetCode solutions in C++
 |  |
 | ------- |
 | [3842-toggle-light-bulbs](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/3894-traffic-signal-color) |
 ## Design
 |  |
 | ------- |
