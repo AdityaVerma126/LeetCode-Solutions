@@ -151,6 +151,7 @@ My LeetCode solutions in C++
 |  |
 | ------- |
 | [0066-plus-one](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0066-plus-one) |
+| [0069-sqrtx](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0069-sqrtx) |
 | [0268-missing-number](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0268-missing-number) |
 | [3894-traffic-signal-color](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/3894-traffic-signal-color) |
 ## Binary Lifting
@@ -168,6 +169,7 @@ My LeetCode solutions in C++
 ## Binary Search
 |  |
 | ------- |
+| [0069-sqrtx](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0069-sqrtx) |
 | [0222-count-complete-tree-nodes](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0222-count-complete-tree-nodes) |
 | [0268-missing-number](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0349-intersection-of-two-arrays) |
@@ -206,4 +208,8 @@ My LeetCode solutions in C++
 | [0450-delete-node-in-a-bst](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0450-delete-node-in-a-bst) |
 | [0700-search-in-a-binary-search-tree](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0700-search-in-a-binary-search-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0701-insert-into-a-binary-search-tree) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
