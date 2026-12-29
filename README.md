@@ -174,6 +174,7 @@ My LeetCode solutions in C++
 | [0268-missing-number](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0268-missing-number) |
 | [0278-first-bad-version](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0278-first-bad-version) |
 | [0349-intersection-of-two-arrays](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0349-intersection-of-two-arrays) |
+| [0374-guess-number-higher-or-lower](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0374-guess-number-higher-or-lower) |
 | [0888-fair-candy-swap](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0888-fair-candy-swap) |
 ## Bit Manipulation
 |  |
@@ -217,4 +218,5 @@ My LeetCode solutions in C++
 |  |
 | ------- |
 | [0278-first-bad-version](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0278-first-bad-version) |
+| [0374-guess-number-higher-or-lower](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0374-guess-number-higher-or-lower) |
 <!---LeetCode Topics End-->
