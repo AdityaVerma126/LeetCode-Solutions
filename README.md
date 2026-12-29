@@ -20,6 +20,7 @@ My LeetCode solutions in C++
 | [0697-degree-of-an-array](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0697-degree-of-an-array) |
 | [0888-fair-candy-swap](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0888-fair-candy-swap) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
+| [1346-check-if-n-and-its-double-exist](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/1346-check-if-n-and-its-double-exist) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/2149-rearrange-array-elements-by-sign) |
 | [3842-toggle-light-bulbs](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/3842-toggle-light-bulbs) |
 ## Two Pointers
@@ -28,6 +29,7 @@ My LeetCode solutions in C++
 | [0027-remove-element](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0027-remove-element) |
 | [0287-find-the-duplicate-number](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0287-find-the-duplicate-number) |
 | [0349-intersection-of-two-arrays](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0349-intersection-of-two-arrays) |
+| [1346-check-if-n-and-its-double-exist](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/1346-check-if-n-and-its-double-exist) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/2149-rearrange-array-elements-by-sign) |
 ## String
 |  |
@@ -153,6 +155,7 @@ My LeetCode solutions in C++
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 | [0888-fair-candy-swap](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0888-fair-candy-swap) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
+| [1346-check-if-n-and-its-double-exist](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/1346-check-if-n-and-its-double-exist) |
 | [3842-toggle-light-bulbs](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/3842-toggle-light-bulbs) |
 ## Sorting
 |  |
@@ -163,6 +166,7 @@ My LeetCode solutions in C++
 | [0414-third-maximum-number](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0414-third-maximum-number) |
 | [0888-fair-candy-swap](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0888-fair-candy-swap) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
+| [1346-check-if-n-and-its-double-exist](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/1346-check-if-n-and-its-double-exist) |
 | [3842-toggle-light-bulbs](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/3842-toggle-light-bulbs) |
 ## Math
 |  |
@@ -196,6 +200,7 @@ My LeetCode solutions in C++
 | [0349-intersection-of-two-arrays](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0349-intersection-of-two-arrays) |
 | [0374-guess-number-higher-or-lower](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0374-guess-number-higher-or-lower) |
 | [0888-fair-candy-swap](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0888-fair-candy-swap) |
+| [1346-check-if-n-and-its-double-exist](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/1346-check-if-n-and-its-double-exist) |
 ## Bit Manipulation
 |  |
 | ------- |
