@@ -37,6 +37,7 @@ My LeetCode solutions in C++
 | ------- |
 | [0020-valid-parentheses](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0020-valid-parentheses) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0297-serialize-and-deserialize-binary-tree) |
+| [0389-find-the-difference](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0389-find-the-difference) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3894-traffic-signal-color](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/3894-traffic-signal-color) |
 ## Stack
@@ -152,6 +153,7 @@ My LeetCode solutions in C++
 | [0219-contains-duplicate-ii](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0219-contains-duplicate-ii) |
 | [0268-missing-number](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0349-intersection-of-two-arrays) |
+| [0389-find-the-difference](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0389-find-the-difference) |
 | [0496-next-greater-element-i](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0496-next-greater-element-i) |
 | [0697-degree-of-an-array](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0697-degree-of-an-array) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
@@ -166,6 +168,7 @@ My LeetCode solutions in C++
 | [0217-contains-duplicate](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0349-intersection-of-two-arrays) |
+| [0389-find-the-difference](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0389-find-the-difference) |
 | [0414-third-maximum-number](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0414-third-maximum-number) |
 | [0888-fair-candy-swap](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0888-fair-candy-swap) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
@@ -210,6 +213,7 @@ My LeetCode solutions in C++
 | [0222-count-complete-tree-nodes](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0222-count-complete-tree-nodes) |
 | [0268-missing-number](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0287-find-the-duplicate-number) |
+| [0389-find-the-difference](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0389-find-the-difference) |
 ## Linked List
 |  |
 | ------- |
