@@ -39,6 +39,7 @@ My LeetCode solutions in C++
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0389-find-the-difference](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0389-find-the-difference) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/2053-kth-distinct-string-in-an-array) |
+| [3146-permutation-difference-between-two-strings](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/3146-permutation-difference-between-two-strings) |
 | [3894-traffic-signal-color](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/3894-traffic-signal-color) |
 ## Stack
 |  |
@@ -161,6 +162,7 @@ My LeetCode solutions in C++
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/1346-check-if-n-and-its-double-exist) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/2053-kth-distinct-string-in-an-array) |
+| [3146-permutation-difference-between-two-strings](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/3146-permutation-difference-between-two-strings) |
 | [3842-toggle-light-bulbs](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/3842-toggle-light-bulbs) |
 ## Sorting
 |  |
