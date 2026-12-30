@@ -21,6 +21,7 @@ My LeetCode solutions in C++
 | [0888-fair-candy-swap](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0888-fair-candy-swap) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/1346-check-if-n-and-its-double-exist) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/2149-rearrange-array-elements-by-sign) |
 | [3842-toggle-light-bulbs](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/3842-toggle-light-bulbs) |
 ## Two Pointers
@@ -36,6 +37,7 @@ My LeetCode solutions in C++
 | ------- |
 | [0020-valid-parentheses](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0020-valid-parentheses) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0297-serialize-and-deserialize-binary-tree) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3894-traffic-signal-color](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/3894-traffic-signal-color) |
 ## Stack
 |  |
@@ -156,6 +158,7 @@ My LeetCode solutions in C++
 | [0888-fair-candy-swap](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0888-fair-candy-swap) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/1346-check-if-n-and-its-double-exist) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3842-toggle-light-bulbs](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/3842-toggle-light-bulbs) |
 ## Sorting
 |  |
@@ -264,4 +267,8 @@ My LeetCode solutions in C++
 |  |
 | ------- |
 | [0287-find-the-duplicate-number](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0287-find-the-duplicate-number) |
+## Counting
+|  |
+| ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 <!---LeetCode Topics End-->
