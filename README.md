@@ -10,6 +10,7 @@ My LeetCode solutions in C++
 | [0066-plus-one](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0066-plus-one) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0217-contains-duplicate](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0219-contains-duplicate-ii) |
 | [0268-missing-number](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0268-missing-number) |
@@ -28,6 +29,7 @@ My LeetCode solutions in C++
 |  |
 | ------- |
 | [0027-remove-element](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0027-remove-element) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0287-find-the-duplicate-number](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0287-find-the-duplicate-number) |
 | [0349-intersection-of-two-arrays](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0349-intersection-of-two-arrays) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/1346-check-if-n-and-its-double-exist) |
@@ -201,6 +203,7 @@ My LeetCode solutions in C++
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0069-sqrtx) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0222-count-complete-tree-nodes](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0222-count-complete-tree-nodes) |
 | [0268-missing-number](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0268-missing-number) |
 | [0278-first-bad-version](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0278-first-bad-version) |
