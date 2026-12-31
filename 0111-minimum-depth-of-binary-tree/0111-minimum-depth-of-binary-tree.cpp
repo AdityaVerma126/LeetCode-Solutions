@@ -12,7 +12,7 @@
 class Solution {
 public:
    int depth(TreeNode* root , int d,int &minD){
-    if(root == NULL) return 0;
+    if(root == NULL || d>= minD) return 0;
     if(root ->left == NULL && root->right==NULL){
         minD = min(minD,d);
         return minD;
