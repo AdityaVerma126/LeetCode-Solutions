@@ -14,6 +14,7 @@ My LeetCode solutions in C++
 | [0217-contains-duplicate](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0219-contains-duplicate-ii) |
 | [0268-missing-number](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0268-missing-number) |
+| [0284-peeking-iterator](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0284-peeking-iterator) |
 | [0287-find-the-duplicate-number](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0287-find-the-duplicate-number) |
 | [0349-intersection-of-two-arrays](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0349-intersection-of-two-arrays) |
 | [0414-third-maximum-number](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0414-third-maximum-number) |
@@ -247,6 +248,7 @@ My LeetCode solutions in C++
 |  |
 | ------- |
 | [0173-binary-search-tree-iterator](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0173-binary-search-tree-iterator) |
+| [0284-peeking-iterator](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0284-peeking-iterator) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0297-serialize-and-deserialize-binary-tree) |
 ## Monotonic Stack
 |  |
@@ -279,6 +281,7 @@ My LeetCode solutions in C++
 |  |
 | ------- |
 | [0173-binary-search-tree-iterator](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0173-binary-search-tree-iterator) |
+| [0284-peeking-iterator](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0284-peeking-iterator) |
 ## Pigeonhole Principle
 |  |
 | ------- |
