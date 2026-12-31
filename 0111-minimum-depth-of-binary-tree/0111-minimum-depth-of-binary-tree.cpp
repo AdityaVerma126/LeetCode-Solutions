@@ -20,10 +20,9 @@ public:
       d++;
     
         
-       int rh= depth(root->right,d,minD);
-        int lh =depth(root->left,d,minD);
-        int x = max(lh,rh);
-        return min(minD,x);
+       depth(root->right, d, minD);
+      depth(root->left, d, minD);
+       return minD;
 
    }
     int minDepth(TreeNode* root) {
