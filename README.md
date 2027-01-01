@@ -7,6 +7,7 @@ My LeetCode solutions in C++
 |  |
 | ------- |
 | [0027-remove-element](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0027-remove-element) |
+| [0045-jump-game-ii](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0055-jump-game) |
 | [0066-plus-one](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0066-plus-one) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
@@ -148,6 +149,7 @@ My LeetCode solutions in C++
 ## Dynamic Programming
 |  |
 | ------- |
+| [0045-jump-game-ii](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0055-jump-game) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0124-binary-tree-maximum-path-sum) |
 ## Breadth-First Search
@@ -303,5 +305,6 @@ My LeetCode solutions in C++
 ## Greedy
 |  |
 | ------- |
+| [0045-jump-game-ii](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0055-jump-game) |
 <!---LeetCode Topics End-->
