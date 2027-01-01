@@ -7,6 +7,7 @@ My LeetCode solutions in C++
 |  |
 | ------- |
 | [0027-remove-element](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0027-remove-element) |
+| [0055-jump-game](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0055-jump-game) |
 | [0066-plus-one](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0066-plus-one) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
@@ -147,6 +148,7 @@ My LeetCode solutions in C++
 ## Dynamic Programming
 |  |
 | ------- |
+| [0055-jump-game](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0055-jump-game) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0124-binary-tree-maximum-path-sum) |
 ## Breadth-First Search
 |  |
@@ -298,4 +300,8 @@ My LeetCode solutions in C++
 |  |
 | ------- |
 | [2053-kth-distinct-string-in-an-array](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/2053-kth-distinct-string-in-an-array) |
+## Greedy
+|  |
+| ------- |
+| [0055-jump-game](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0055-jump-game) |
 <!---LeetCode Topics End-->
