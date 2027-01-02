@@ -42,6 +42,7 @@ My LeetCode solutions in C++
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0020-valid-parentheses) |
+| [0290-word-pattern](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0290-word-pattern) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0389-find-the-difference](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0389-find-the-difference) |
 | [1796-second-largest-digit-in-a-string](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/1796-second-largest-digit-in-a-string) |
@@ -173,6 +174,7 @@ My LeetCode solutions in C++
 | [0217-contains-duplicate](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0219-contains-duplicate-ii) |
 | [0268-missing-number](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0268-missing-number) |
+| [0290-word-pattern](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0290-word-pattern) |
 | [0349-intersection-of-two-arrays](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0349-intersection-of-two-arrays) |
 | [0389-find-the-difference](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0389-find-the-difference) |
 | [0496-next-greater-element-i](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0496-next-greater-element-i) |
