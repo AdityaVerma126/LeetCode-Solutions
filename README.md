@@ -25,6 +25,7 @@ My LeetCode solutions in C++
 | [0888-fair-candy-swap](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0888-fair-candy-swap) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/1346-check-if-n-and-its-double-exist) |
+| [1423-maximum-points-you-can-obtain-from-cards](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/2149-rearrange-array-elements-by-sign) |
 | [3842-toggle-light-bulbs](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/3842-toggle-light-bulbs) |
@@ -221,6 +222,7 @@ My LeetCode solutions in C++
 |  |
 | ------- |
 | [0219-contains-duplicate-ii](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0219-contains-duplicate-ii) |
+| [1423-maximum-points-you-can-obtain-from-cards](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 ## Binary Search
 |  |
 | ------- |
@@ -311,4 +313,8 @@ My LeetCode solutions in C++
 | ------- |
 | [0045-jump-game-ii](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/0055-jump-game) |
+## Prefix Sum
+|  |
+| ------- |
+| [1423-maximum-points-you-can-obtain-from-cards](https://github.com/AdityaVerma126/LeetCode-Solutions/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 <!---LeetCode Topics End-->
